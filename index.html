@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Floating Heart Balloons Background -->
+    <div class="balloons-container" id="balloonsContainer"></div>
+
+    <!-- Home Section -->
+    <div class="section" id="homeSection">
+        <div class="content">
+            <img src="Cupid.jpg" alt="Cupid" class="cupid-image">
+            <h1 class="question">Can you be my Valentine?</h1>
+            <div class="buttons">
+                <button class="btn yes-btn" onclick="showEnvelope()">Yes</button>
+                <button class="btn no-btn" onclick="showSad()">No</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sad/Crying Section -->
+    <div class="section hidden" id="sadSection">
+        <div class="content">
+            <img src="https://media.giphy.com/media/l378AEZceMwWboAQE/giphy.gif" alt="Crying" class="sad-gif">
+            <h2 class="sad-message">Please don't say no! 🥺</h2>
+            <button class="btn back-btn" onclick="goBack()">Go Back</button>
+        </div>
+    </div>
+
+    <!-- Envelope Section -->
+    <div class="section hidden" id="envelopeSection">
+        <div class="content">
+            <h2 class="click-text">Click the Envelope</h2>
+            <img src="Burgundy Envelope.jpg" alt="Envelope" class="envelope" onclick="openEnvelope()">
+        </div>
+    </div>
+
+    <!-- Love Letter Section -->
+    <div class="section hidden" id="loveLetterSection">
+        <div class="content">
+            <img src="Jeff.jpg" alt="Love Image" class="love-image">
+            <div class="letter">
+                <p>Happy Valentine’s Day, my love. ❤️</p>
+                <p>I just want to take a moment to tell you how incredibly thankful I am that I met you. Out of all the people in this world, I found you — and that’s something I will always be grateful for. You are not just my boyfriend, you are my partner
+                    in life. You are the person I laugh with, dream with, plan with, and grow with. Having you beside me makes everything feel lighter, safer, and more meaningful.</p>
+                <p>Thank you for loving me the way you do. Thank you for your patience, your understanding, your quiet strength, and the little things you do that mean more than you probably realize. You make me feel valued, heard, and supported. And I hope
+                    you know that you deserve that same kind of love too.</p>
+                <p>I may not always see the battles you fight in silence, the worries you keep to yourself, or the pressure you carry quietly — but I pray that you succeed in all of them. I hope you win every silent battle you never mentioned. I hope you
+                    always find the strength to keep going, even on the days when it feels heavy. And whenever you feel tired, overwhelmed, or unsure, please remember that you don’t have to face anything alone. I am here for you — always. Through the
+                    good days, the bad days, and everything in between.</p>
+                <p>I’m so proud of the man you are becoming. I believe in your dreams, your goals, and your future. I believe in you even on the days you doubt yourself. And I promise to stand beside you, to support you, and to love you through every chapter
+                    of our lives.</p>
+                <p>I’m looking forward to more Valentine’s Days with you — more memories, more laughter, more milestones, more simple moments that mean the world to us. I can’t wait to celebrate not just today, but every day that we get to spend together.</p>
+                <p>Thank you for being my safe place, my best friend, and my forever Valentine. I love you more than words can ever fully explain. </p>
+                <p>With all my love,<br>Your Wife, Your Valentine ❤️</p>
+            </div>
+            <video class="love-video" autoplay loop muted playsinline>
+                <source src="Falling in love.mp4" type="video/mp4">
+            </video>
+            <button class="btn back-btn" onclick="goToHome()">Go Back</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
